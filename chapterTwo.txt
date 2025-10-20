@@ -1,0 +1,1 @@
+This is the second attempt of creating, opening, adding, and commiting my files through git. 
